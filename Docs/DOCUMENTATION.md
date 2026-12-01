@@ -17,7 +17,6 @@ Version 1.0.0 — supports Unreal Engine 5.8.
 7. [Project Settings Reference](#project-settings-reference)
 8. [Saving Bindings](#saving-bindings)
 9. [Troubleshooting](#troubleshooting)
-10. [Version History](#version-history)
 
 ---
 
@@ -283,14 +282,3 @@ Both use the same mapping **Name**. Names must be unique across the game.
 
 **Sensitivity or inversion resets after a restart.**
 Input values are live only. Restore them from your own settings at startup, after the player controller exists.
-
----
-
-## Version History
-
-### 1.0.0
-
-- Initial release: separate keyboard/mouse and gamepad slots, global and per-action block and allow lists, conflict groups and policies, same-action duplicate policy, protected slots.
-- Remapping API with validation (`CanMapKey`), failure reasons as gameplay tags, and a menu-ready sorted view.
-- Menu categories defined in project settings.
-- Shared Scalar, Shared Inversion, Shared Dead Zone and Shared Response Curve input modifiers with live input values.
